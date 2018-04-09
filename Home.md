@@ -1,1 +1,1 @@
-Welcome to the epiphyte wiki!
+Here are the [historical screenshots](https://github.com/lukebayes/epiphyte/wiki/Historical-Screenshots)
