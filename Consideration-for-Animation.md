@@ -35,4 +35,4 @@ I'm considering the following:
 * Subscribe to OnEnterFrame on any component
 * In the OnEnterFrame implementation, subscribe to OnRemoved in each and every parent. If any of these are received, clean up the OnEnterFrame subscription, which should remove all of the others.
 
-
+...to be continued.
