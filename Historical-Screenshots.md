@@ -1,3 +1,16 @@
+# April 15, 2018
+![](https://raw.githubusercontent.com/lukebayes/epiphyte/master/media/screens/ScreenShot-2018-04-15.png)
+* Introduced Traits system that allows us to apply bags of property values to slices of the component tree
+* Introduced Transition system, still very sparse (no orchestration and not working across Recompose() calls
+* Introduced Fake Time package to make testing simpler
+* Moved Frame Loop into Builder and out of concrete window (still work to do extracting platform stuff out of concrete window implementations)
+
+## Current Considerations
+* Whether concrete platform implementation code belongs in functions or objects (Glfw, Nano, Android, etc.)
+* Implementation details on component reuse across Recompose() calls
+* Ideas for breaking up Component mega struct
+* Ideas for creating packages for implementation code in module while avoiding circular dependencies
+
 # April 9, 2018
 ![](https://raw.githubusercontent.com/lukebayes/epiphyte/master/media/screens/ScreenShot-2018-04-09.png)
 * Flexible box layouts are mostly working. Still need:
