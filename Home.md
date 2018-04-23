@@ -1,1 +1,1 @@
-Here are the [historical screenshots](https://github.com/lukebayes/epiphyte/wiki/Historical-Screenshots)
+Here is the [progress log](https://github.com/lukebayes/epiphyte/wiki/Progress-Log)
