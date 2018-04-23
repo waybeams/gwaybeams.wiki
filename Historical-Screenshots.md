@@ -1,3 +1,14 @@
+# April 23, 2018
+![](https://github.com/lukebayes/epiphyte/blob/master/media/screens/ScreenShot-2018-04-23.png)
+* Introduced Focusable (interactive) interface
+* Implemented Focusable on Component
+* Introduced preliminary support for mouse movement in NanoWindow and Component
+* Introduced preliminary support for Gutter layout spacing
+* Introduced preliminary support for QuerySelector and QuerySelectorAll
+* Introduced fake Time package for testing temporal features (like animations)
+* Introduced preliminary event system with support for bubbling
+
+
 # April 15, 2018
 ![](https://raw.githubusercontent.com/lukebayes/epiphyte/master/media/screens/ScreenShot-2018-04-15.png)
 * Introduced Traits system that allows us to apply bags of property values to slices of the component tree
