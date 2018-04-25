@@ -8,11 +8,9 @@ Any given state can be assigned using the `SetState` method on component or the 
 
 When a component enters a given state, the associated bag of options will be executed and the component will be invalidated so that updates can be rendered in the next frame.
 
-Here's the rub.
+If the component State is set back to "default," all of the options that were originally assigned to the component will be re-applied, very likely wasting lots of work. To avoid this, create a new State named "default" and only update those properties that your other states manipulate.
 
-Because we don't know what your named bag of options did to a given component, you'll need to define the special "default" state to undo whatever your custom state options did when we entered that state. If you provide a state named, "default", the Builder will call SetState("default") when the component is initialized. This is also how you would return your component to it's "default" state.
-
-Here's an example of a component with some custom states:
+Here's an example of a component with some custom states and the "default" override:
 ```go
 ColorBox := NewComponentFactory("CustomBox", NewComponent,
               Width(50), Height(50),
