@@ -14,12 +14,12 @@ Because we don't know what your named bag of options did to a given component, y
 
 Here's an example of a component with some custom states:
 ```go
-CustomBox := NewComponentFactory("CustomBox", NewComponent,
+ColorBox := NewComponentFactory("CustomBox", NewComponent,
               Width(50), Height(50),
               State("default", BgColor(0xff0000ff),
-              State("foo", BgColor(0x00ff00ff)),
-              State("bar", BgColor(0x0000ffff))
+              State("green", BgColor(0x00ff00ff)),
+              State("blue", BgColor(0x0000ffff))
 
 // Instantiate a 50x50 box with a green background.
-CustomBox(NewBuilder(), SetState("foo"))
+ColorBox(NewBuilder(), SetState("green"))
 ```
