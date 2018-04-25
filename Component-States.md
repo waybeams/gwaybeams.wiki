@@ -2,7 +2,7 @@
 
 Despite the warning, sometimes we need State and here's some info on how to get you some State in Waybeams.
 
-A component State is a named bag of `ComponentOptions`, including the `Children()` option to recompose a component when it enters the named State.
+A component State is a named bag of `ComponentOptions`, optionally including the `Children()` option to recompose a component when it enters the named State.
 
 Any given state can be assigned using the `SetState` method on component or the `SetState` `ComponentOption`.
 
