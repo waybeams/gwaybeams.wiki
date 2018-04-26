@@ -1,12 +1,12 @@
 ![States Are Bad. mmmkay?](https://github.com/waybeams/waybeams/blob/master/media/wiki/statesarebad.jpg)
 
-Despite the warning, sometimes we need State and here's some info on how to get you some State in Waybeams.
+Despite the dire warnings, sometimes we need State and here's some info on how to get you some State in Waybeams.
 
-A component State is a named bag of `ComponentOptions`, optionally including the `Children()` option to recompose a component when it enters the named State.
+A component `State` is a named bag of `ComponentOptions`, even (optionally) including the `Children()` option to recompose a component when it enters the named State.
 
 Any given state can be created using the `AddState` method (or option) on components.
 
-Whichever state is added first, will automatically be applied when the component is instantiated. By convention, we often name this the "default" state.
+Whichever state is added first, will automatically be applied when the component is instantiated. Unless another name is more appropriate, we usually name this the "default" state.
 
 When a component enters a given state, the associated bag of options will be executed and the component will be invalidated so that updates can be rendered in the next frame.
 
