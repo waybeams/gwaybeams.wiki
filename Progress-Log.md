@@ -1,12 +1,12 @@
 # April 28, 2018
 ![](https://github.com/lukebayes/epiphyte/blob/master/media/screens/ScreenRec-2018-04-28.gif)
-* Fixed button handling
+* Introduced TextInput and preliminary text handling
 * Fixed button states
+* Fixed button events
 * Introduced focus support
-* Fixed cursor handling support
-* Introduced CircleCI support
+* Fixed/Introduced cursor handling
+* Introduced CircleCI integration
 * Added OpenTestWindow() to support testing visual components
-* Introduced states
 
 # April 23, 2018
 ![](https://github.com/lukebayes/epiphyte/blob/master/media/screens/ScreenShot-2018-04-23.png)
