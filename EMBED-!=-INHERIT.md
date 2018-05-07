@@ -1,8 +1,8 @@
 # In Go, embed is not equal to extend, and failure to understand this fact is harmful!
 
-I keep getting bit by this, so I'm publishing here for myself and for posterity.
+No matter how many times Rob Pike tries to tell me this, I keep failing to hear him. Perhaps this has mostly to do with my own obstinance (I do have an oversupply from birth). Whatever the reason, I keep getting bit by this, so I'm publishing here for my future self and for posterity.
 
-Despite the syntactical sugar that can make an instance of `type A` look like it might be a `type B`, struct embedding in Go is NOT inheritance.
+Despite the syntactical sugar that can make an instance of `type A` look like it might be a `type B`, struct embedding in Go is NOT inheritance. 
 
 All embedded methods that directly access the embedded struct receive ONLY the embedded struct, and not what is typically viewed as the concrete (or in Go parlance, embedd-ing) struct.
 
