@@ -7,6 +7,8 @@ Despite the syntactical sugar that can make an instance of `type A` look like it
 All embedded methods that directly access the embedded struct receive ONLY the embedded struct, and not what is typically viewed as the concrete (or in Go parlance, embedd-ing) struct.
 
 ```golang
+type BaseType struct {}
+
 func (t *BaseType) StoreMe() {
   // t is precisely what it says it is, and it will never,
   // ever, ever be a reference to any Composing struct.
@@ -15,6 +17,10 @@ func (t *BaseType) StoreMe() {
 ```
 When I embed that Base type and call StoreMe(), I don't get a reference to my embedding type, I get a reference to the embedded base type.
 ```golang
+type SubType {
+  BaseType
+}
+
 func (s *SubType) DoSomething() {
    s.StoreMe() // Stores a *BaseType, not a *SubType.
 }
