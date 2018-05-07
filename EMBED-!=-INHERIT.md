@@ -8,7 +8,8 @@ All embedded methods that directly access the embedded struct receive ONLY the e
 
 ```golang
 func (t *BaseType) StoreMe() {
-  // t is precisely what it says it is, and it will never, ever, ever be a reference to any Composing struct.
+  // t is precisely what it says it is, and it will never,
+  // ever, ever be a reference to any Composing struct.
   t.ref = t
 }
 ```
