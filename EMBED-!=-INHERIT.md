@@ -37,6 +37,8 @@ In conclusion, don't pretend you can design an OO Composite structure out of abs
 Here's a [Playground example](https://play.golang.org/p/BoQyjPbCK_P) of my most recent failure
  (and as a [Gist](https://gist.github.com/lukebayes/ae7eb488a30130cb84cc6f43b4c29629), just in case).
 
-When the Go gods tell us, "[Go is about composition](https://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html)," they do not mean "about" in some gentle, fuzzy kind-hearted way.
+When the Go gods tell us, "[Go is about composition](https://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html)," they do not mean "about" in some gentle, fuzzy kind-hearted, post-modern, subjective, do-what-feels-right kind of way.
 
-What they mean is, "Thou shalt use composition and never, ever consider anything you create as heritable, else you shall be struck down wherefore ever you stand!"
+What they mean is:
+
+## Thou shalt use composition and should ye consider any single thing as heritable, ye shall be struck down and burn for all eternity!
