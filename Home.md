@@ -3,5 +3,5 @@ Here is the [progress log](https://github.com/lukebayes/epiphyte/wiki/Progress-L
 
 
 # Gommandments
-* 2018-05-07 [Functions != Structs](https://github.com/waybeams/waybeams/wiki/In-Go,-function-descriptions-are-more-specific-than-structs)
+* 2018-05-07 [STRUCT != FUNC](https://github.com/waybeams/waybeams/wiki/STRUCT-!=-FUNC)
 * 2018-05-07 [EMBED != INHERIT](https://github.com/waybeams/waybeams/wiki/EMBED-!=-INHERIT)
