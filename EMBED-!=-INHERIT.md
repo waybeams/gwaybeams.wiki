@@ -34,8 +34,8 @@ The implication here is that every time I treat Go embed sugar as if it works li
 
 In conclusion, don't pretend you can design an OO Composite structure out of abstract base types that are composed by things that are more specific. You have to invert the composition relationship and build some tree structure that then composes your concrete/specific types.
 
-Here's a running example of my most recent failure:
-https://play.golang.org/p/BoQyjPbCK_P
+Here's a [Playground example](https://play.golang.org/p/BoQyjPbCK_P) of my most recent failure:
+ (and as a [Gist](https://gist.github.com/lukebayes/ae7eb488a30130cb84cc6f43b4c29629), just in case).
 
 When the Go gods tell us, "[Go is about composition](https://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html)," they do not mean "about" in some gentle, fuzzy kind-hearted way.
 
