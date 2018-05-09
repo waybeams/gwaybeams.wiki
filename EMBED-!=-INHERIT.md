@@ -41,4 +41,4 @@ When the Go gods tell us, "[Go is about composition](https://commandcenter.blogs
 
 What they mean is:
 
-## Thou shalt use composition and should ye consider any single thing as heritable, ye shall be struck down and burn for all eternity!
+## Thou shalt use composition and should ye consider any single thing as heritable, ye shall be struck down (sometime later) and burned for all eternity!
