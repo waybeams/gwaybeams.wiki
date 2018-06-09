@@ -1,0 +1,1 @@
+[Adobe's Command Parameter Synthesis through Property Models](https://parasol.tamu.edu/~jarvi/papers/gpce08.pdf)
