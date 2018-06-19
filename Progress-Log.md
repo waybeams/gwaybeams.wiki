@@ -1,5 +1,25 @@
+# June 19, 2018
+![](https://github.com/waybeams/waybeams/blob/master/media/screens/Screen%20Recording%202018-06-19%20at%2004.53%20PM.gif)
+* Completely reworked Specification model to a simple struct and moved layout rules and constraints mainly into the layout module
+* Working on TODOMVC implementation as near term destination
+* Many features are working, (though very inefficiently for now)
+* Introduced Text measurement to expand component size based on content
+* Migrated layout algorithms and constraints out of component and into functional layouts
+* Split layout execution along horizontal and vertical axes
+* Integrated layout rework and expansion depending on results for child layouts
+* Made library importable by external applications that use Golang workspaces
+* Cleaned up assert functions to panic and no longer require the testing.T object.
+* Accept and bubble key events through components
+
+![](https://github.com/waybeams/waybeams/blob/master/media/screens/Screen%20Shot%202018-06-19%20at%204.49.23%20PM.png)
+* First pass at drawing into the Browser via Gopherjs
+* No input support yet
+* Text measurement is faked here (that's why text is clipped)
+* Gzipped js bundle is 118kb
+
+
 # April 28, 2018
-![](https://github.com/lukebayes/epiphyte/blob/master/media/screens/ScreenRec-2018-04-28.gif)
+![](https://github.com/waybeams/waybeams/blob/master/media/screens/ScreenRec-2018-04-28.gif)
 * Introduced TextInput and preliminary text handling
 * Fixed button states
 * Fixed button events
